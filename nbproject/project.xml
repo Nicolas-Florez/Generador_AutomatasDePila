@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://www.netbeans.org/ns/project/1">
+    <type>org.netbeans.modules.maven</type>
+    <configuration>
+        <data xmlns="http://www.netbeans.org/ns/maven/configuration" xmlns:cf="http://www.netbeans.org/ns/maven-classpath/1">
+            <cf:classpath>
+                <cf:entry kind="src" path="src/main/java"/>
+                <cf:entry kind="src" path="src/test/java"/>
+                <cf:entry kind="output" path="target/classes"/>
+                <cf:entry kind="test-output" path="target/test-classes"/>
+            </cf:classpath>
+        </data>
+    </configuration>
+</project>
+
